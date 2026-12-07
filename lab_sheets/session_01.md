@@ -25,7 +25,7 @@ Today Codex will produce a data-quality report and one chart. With your partner,
 
 Your repository is empty at first. In this step Codex copies the lab files into it.
 
-1. In ChatGPT in your browser, click the **three dots** in the narrow bar on the far left, then **Codex**. Click the box above the message field, choose **Cloud**, then your environment. The facilitator gives you its name. Before you type, check the two controls below the message field: the approval control must not show **Full access**, and the model and effort should read **GPT-6.2 Sol Medium**, or the model the facilitator names (the slides show both, after frame 6).
+1. In ChatGPT in your browser, click the **three dots** in the narrow bar on the far left, then **Codex**. Click the box above the message field, choose **Cloud**, then your environment. The facilitator gives you its name. Before you type, check the two controls below the message field: the approval control must not show **Full access**, and the model and effort should read **GPT-6.2 Sol Medium**, or the model the facilitator names (the slides show both, after frame 11).
 2. Ask Codex exactly this:
    > Copy all files and folders from github.com/Mhod-gad/fbs-lab, except .git, into the top level of this repository, not into a subfolder. Then commit them to the main branch of my connected GitHub repo and list the top-level files.
 

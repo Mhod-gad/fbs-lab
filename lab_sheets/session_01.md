@@ -17,7 +17,7 @@ Your repository is where GitHub keeps your lab files and their history. Your env
 
 ## Before you prompt
 
-Today Codex will produce a data-quality report and one chart. With your partner, write down:
+Today Codex will check two tables, customers and their savings accounts, and produce a data-quality report (are the data complete and correct?) and one chart. With your partner, write down:
 - what a good data-quality report should contain
 - how you will check that it is right
 

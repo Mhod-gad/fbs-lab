@@ -1,0 +1,50 @@
+table,check,field,rows_checked,count,rule
+customers,input_rows,,12000,12000,Rows in the source CSV
+customers,missing_columns,,,0,Columns in the dictionary absent from the CSV
+customers,unexpected_columns,,,0,CSV columns absent from the dictionary
+customers,duplicate_rows,,12000,0,Exact duplicate copies after the first occurrence
+customers,duplicate_id_rows,customer_id,12000,0,"Extra rows for a repeated nonblank identifier, expected unique"
+customers,missing_values,customer_id,12000,0,Blank or whitespace-only values
+customers,missing_values,age,12000,120,Blank or whitespace-only values
+customers,invalid_number,age,11880,0,Finite numeric value in years
+customers,missing_values,region,12000,0,Blank or whitespace-only values
+customers,missing_values,customer_since,12000,0,Blank or whitespace-only values
+customers,invalid_date,customer_since,12000,0,Valid calendar date in YYYY-MM-DD form
+customers,date_after_snapshot,customer_since,12000,0,Date must be on or before 2024-12-31
+customers,missing_values,employment_status,12000,0,Blank or whitespace-only values
+customers,invalid_category,employment_status,12000,0,Allowed values are employed / self_employed / retired / other
+customers,missing_values,annual_income_gbp,12000,200,Blank or whitespace-only values
+customers,invalid_number,annual_income_gbp,11800,0,Finite numeric value in £
+customers,missing_values,digital_user,12000,0,Blank or whitespace-only values
+customers,invalid_category,digital_user,12000,0,Allowed values are True / False
+customers,missing_values,channel_joined,12000,0,Blank or whitespace-only values
+customers,invalid_category,channel_joined,12000,0,Allowed values are branch / online / broker
+savings_accounts,input_rows,,12236,12236,Rows in the source CSV
+savings_accounts,missing_columns,,,0,Columns in the dictionary absent from the CSV
+savings_accounts,unexpected_columns,,,0,CSV columns absent from the dictionary
+savings_accounts,duplicate_rows,,12236,40,Exact duplicate copies after the first occurrence
+savings_accounts,duplicate_id_rows,account_id,12236,40,"Extra rows for a repeated nonblank identifier, expected unique"
+savings_accounts,missing_values,account_id,12236,0,Blank or whitespace-only values
+savings_accounts,missing_values,customer_id,12236,0,Blank or whitespace-only values
+savings_accounts,missing_values,product_type,12236,0,Blank or whitespace-only values
+savings_accounts,invalid_category,product_type,12236,0,Allowed values are instant_access / notice_90 / fixed_1y
+savings_accounts,missing_values,open_date,12236,50,Blank or whitespace-only values
+savings_accounts,invalid_date,open_date,12186,0,Valid calendar date in YYYY-MM-DD form
+savings_accounts,date_after_snapshot,open_date,12186,0,Date must be on or before 2024-12-31
+savings_accounts,missing_values,balance_2024_12_31_gbp,12236,0,Blank or whitespace-only values
+savings_accounts,invalid_number,balance_2024_12_31_gbp,12236,0,Finite numeric value in £
+savings_accounts,missing_values,interest_rate_pct,12236,0,Blank or whitespace-only values
+savings_accounts,invalid_number,interest_rate_pct,12236,0,Finite numeric value in % per year
+savings_accounts,missing_values,best_market_rate_pct,12236,0,Blank or whitespace-only values
+savings_accounts,invalid_number,best_market_rate_pct,12236,0,Finite numeric value in % per year
+savings_accounts,missing_values,closed_in_2025,12236,0,Blank or whitespace-only values
+savings_accounts,invalid_category,closed_in_2025,12236,0,Allowed values are True / False
+savings_accounts,missing_values,balance_2025_12_31_gbp,12236,0,Blank or whitespace-only values
+savings_accounts,invalid_number,balance_2025_12_31_gbp,12236,0,Finite numeric value in £
+savings_accounts,closed_without_zero_balance,balance_2025_12_31_gbp,1696,0,Account closed in 2025 must have a zero 2025 balance
+savings_accounts,product_types_with_multiple_market_rates,best_market_rate_pct,12236,0,Count of product types with more than one numeric best market rate
+savings_accounts,matched_customer_id,customer_id,12236,12211,Account has a nonblank customer ID present in customers.csv
+savings_accounts,unmatched_customer_id,customer_id,12236,25,Account has a nonblank customer ID absent from customers.csv
+savings_accounts,missing_customer_id,customer_id,12236,0,Account has a blank or whitespace-only customer ID
+savings_accounts,multiple_customer_matches,customer_id,12236,0,Account matches more than one customer row
+savings_accounts,left_join_output_rows,customer_id,12236,12236,Projected rows after a left join on nonblank IDs
